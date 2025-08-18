@@ -1,0 +1,344 @@
+body {
+    width: 300px;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fa;
+    color: #14171a;
+  }
+  
+  #auth-container {
+    margin: 0 auto;
+  }
+  
+  .auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .auth-form h2 {
+    margin: 0 0 15px 0;
+    text-align: center;
+    color: #1da1f2;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  button {
+    padding: 8px 12px;
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+  }
+  
+  button:hover {
+    background-color: #1991db;
+  }
+  
+  #logout-btn {
+    background-color: #e0245e;
+  }
+  
+  #logout-btn:hover {
+    background-color: #c81e58;
+  }
+  
+  a {
+    color: #1da1f2;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  #status-message {
+    margin-top: 15px;
+    padding: 8px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 13px;
+  }
+  
+  .success {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .error {
+    background-color: #ffebee;
+    color: #c62828;
+  }
+
+
+#user-profile {
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+#vote-history {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 10px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.vote-item {
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  border-left: 4px solid #1da1f2;
+}
+
+.vote-item.fake {
+  border-left-color: #e74c3c;
+}
+
+.vote-item.not-fake {
+  border-left-color: #2ecc71;
+}
+
+.vote-item.neutral {
+  border-left-color: #3498db;
+}
+
+.vote-content {
+  font-size: 13px;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vote-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #657786;
+}
+
+.loading-text {
+  text-align: center;
+  color: #657786;
+  font-style: italic;
+}
+
+#refresh-btn {
+  margin-top: 10px;
+  background-color: #17bf63;
+}
+
+#refresh-btn:hover {
+  background-color: #15a955;
+}
+
+
+#toggle-history-btn {
+  margin: 10px 0;
+  background-color: #1da1f2;
+  color: white;
+}
+
+#user-profile {
+  transition: all 0.3s ease;
+}
+
+#vote-history {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 10px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+.vote-item {
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  background-color: #fff;
+  border-left: 4px solid #1da1f2;
+}
+
+.vote-item.fake {
+  border-left-color: #e74c3c;
+}
+
+.vote-item.not-fake {
+  border-left-color: #2ecc71;
+}
+
+.vote-item.neutral {
+  border-left-color: #3498db;
+}
+
+.vote-content {
+  font-size: 13px;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vote-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #657786;
+}
+
+#user-persona {
+  display: block; 
+  visibility: visible;
+  opacity: 1;
+}
+
+/*add these styles in popup.css*/
+.persona-card {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.persona-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.persona-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1da1f2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.persona-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.stat-item {
+  text-align: center;
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #657786;
+}
+
+.persona-description {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.loading-text {
+  text-align: center;
+  color: #657786;
+  font-style: italic;
+}
+
+.error-text {
+  color: #e0245e;
+  text-align: center;
+}
+
+.retry-btn {
+  display: block;
+  margin: 10px auto;
+  padding: 5px 10px;
+  background: #1da1f2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Add this to your CSS */
+#user-guide-btn {
+  margin: 10px 0;
+  background-color: #794bc4;
+  color: white;
+}
+
+#user-guide-btn:hover {
+  background-color: #6a3fb3;
+}
+
+/* Style for the guide content */
+.guide-content {
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.guide-content h3 {
+  margin-top: 0;
+  color: #1da1f2;
+}
+
+.guide-content ul {
+  padding-left: 20px;
+}
+
+#profile-btn {
+  margin: 10px 0;
+  background-color: #794bc4;
+  color: white;
+}
+
+#profile-btn:hover {
+  background-color: #6a3fb3;
+}
+
+.profile-details {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.profile-details p {
+  margin: 8px 0;
+  font-size: 14px;
+}

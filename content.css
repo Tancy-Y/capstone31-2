@@ -1,0 +1,45 @@
+/* Outer container, grey stars */
+.star-rating {
+  position: relative;
+  display: inline-block;
+  font-size: 16px;      /* starts size小 */
+  line-height: 1;
+  color: #ccc;          /* Unfilled star color */
+}
+/* Outer container, grey stars */
+
+
+/* Upper container, yellow stars, cropped according to width */
+.star-rating-top {
+  color: #fc0;          /* Filled star color */
+  position: absolute;
+  top: 0; left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+/* Upper container, yellow stars, cropped according to width */
+
+/* Lower container, grey star */
+.star-rating-bottom {
+  white-space: nowrap;
+}
+
+.tooltip-icon {
+  display: inline-block;
+  margin-left: 6px;
+  cursor: help;
+  font-size: 14px;
+  border-radius: 50%;
+  background-color: #ccc;
+  color: #fff;
+  padding: 0 5px;
+  text-align: center;
+  line-height: 18px;
+  height: 18px;
+  width: 18px;
+}
+
+
+.tooltip-icon:hover {
+  background-color: #888;
+}
